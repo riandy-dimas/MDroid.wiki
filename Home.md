@@ -1,1 +1,3 @@
-Welcome to the mSCeLE-CSUI wiki!
+#Selamat Datang di wiki mSCeLE CSUI!
+Wiki ini merupakan alat bantu untuk mengenalkan Mobile SCeLE of Computer Science Universitas Indonesia :)
+Saat ini aplikasi mSCeLE CSUI sedang dalam tahap pengembangan, mohon dukungan dan doanya! Terima kasih ^^
